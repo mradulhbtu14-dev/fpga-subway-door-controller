@@ -149,6 +149,10 @@ The simulation verifies:
 
 ![Hardware Demonstration](images/Hardware%20Demonstration.jpeg)
 
+A complete video demonstration is available on Youtube
+
+[Watch on YouTube](https://www.youtube.com/watch?v=JajLCogDD-o)
+
 ---
 
 # What I Learned
